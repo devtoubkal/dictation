@@ -59,8 +59,7 @@ dictate --local
 
 The script checks your card, builds llama.cpp with CUDA and downloads the model (4.7 GB, checksums
 verified). It needs the NVIDIA driver, the CUDA toolkit (`nvcc`), `cmake`, `git` and a C++ compiler.
-The build is long and runs the processor hot, above all on a laptop: `JOBS=2 ./setup-local.sh` is
-slower and cooler. Already have a recent CUDA build? `LLAMA_SERVER=/path/to/llama-server ./setup-local.sh` reuses it.
+Already have a recent CUDA build? `LLAMA_SERVER=/path/to/llama-server ./setup-local.sh` reuses it.
 
 AMD and Intel cards are not covered by the script; the cloud backend works without any GPU.
 
