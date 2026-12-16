@@ -1,0 +1,16 @@
+[Unit]
+Description=Dictation pill (state from dictate)
+PartOf=graphical-session.target
+After=graphical-session.target
+StartLimitIntervalSec=60
+StartLimitBurst=3
+
+[Service]
+# The pill's buttons run `dictate`, which needs `uv`.
+Environment=PATH=%h/.local/bin:%h/.cargo/bin:/usr/local/bin:/usr/bin
+ExecStart=quickshell -c dictation-pill
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target
