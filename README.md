@@ -18,7 +18,7 @@ Two ways to transcribe:
 ## Requirements
 
 - A Wayland compositor with layer-shell and virtual-keyboard support. Built and used on
-  [niri](https://github.com/YaLTeR/niri); Sway and Hyprland offer the same protocols but are untested.
+  [niri](https://github.com/YaLTeR/niri); Sway and Hyprland offer the same protocols.
   GNOME does not offer them.
 - `uv`, PipeWire (`pw-record`), `wtype`, `wl-clipboard`, `quickshell`, `libnotify` (`notify-send`).
 
